@@ -1,0 +1,16 @@
+import random
+
+def generate_random_list():
+    random_list = []
+    for _ in range(15):
+        random_list.append(random.randint(1, 100))
+    return random_list
+
+def get_even_numbers(lst):
+    return [num for num in lst if num % 2 == 0]
+
+random_numbers = generate_random_list()
+even_numbers = get_even_numbers(random_numbers)
+
+print("Random numbers:", random_numbers)
+print("Even numbers:", even_numbers)
